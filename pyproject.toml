@@ -5,7 +5,7 @@ requires-python = ">=3.14"
 dependencies = [
     "google-genai>=2.34.0",
     "groq>=1.7.0",
-    "pydantic-ai>=2.69.0",
+    "pydantic-ai>=2.71.0",
     "python-dotenv>=1.2.4",
     "streamlit>=1.67.0",
     "supabase>=2.34.1",
