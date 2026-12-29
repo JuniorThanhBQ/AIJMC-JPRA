@@ -5,18 +5,18 @@ requires-python = ">=3.14"
 dependencies = [
     "google-genai>=2.34.0",
     "groq>=1.7.0",
-    "pydantic-ai>=2.81.0",
+    "pydantic-ai>=2.83.0",
     "python-dotenv>=1.2.4",
-    "streamlit>=1.68.0",
-    "supabase>=2.34.1",
+    "streamlit>=1.69.0",
+    "supabase>=2.34.3",
 ]
 
 [dependency-groups]
 dev = [
     "bandit[sarif,toml]>=1.9.4",
-    "playwright>=1.66.0",
+    "playwright>=1.66.1",
     "pre-commit>=4.7.0",
-    "pylint>=4.2.0",
+    "pylint>=4.2.1",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
 ]
